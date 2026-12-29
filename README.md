@@ -14,7 +14,7 @@ PHP extensions: `bcmath exif gd intl opcache pcntl pdo_pgsql pdo_sqlite zip`.
 Pin the dated tag (`8.4-YYYYMMDD.N`) on servers; `8.4` moves with every build.
 
 ```dockerfile
-FROM ghcr.io/slpxxv/cosmos-php:8.4-YYYYMMDD.N
+FROM ghcr.io/slpxxv/cosmos-php:8.4-20261229.1
 # only what this application needs
 RUN install-php-extensions imagick
 COPY php.ini /usr/local/etc/php/conf.d/zz-app.ini
@@ -50,5 +50,4 @@ docker build --target node -t cosmos-php-node:local . && ./test.sh cosmos-php-no
 
 ## Publishing
 
-GitHub Actions builds on every push to `main`, weekly, and on demand. After the first publish, set both packages to
-public in the GitHub package settings.
+GitHub Actions builds on every push to `main`, weekly, and on demand. Both packages are public.
